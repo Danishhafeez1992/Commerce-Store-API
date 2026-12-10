@@ -1,29 +1,58 @@
-# E Commerce Store
 
-This template should help get you started developing with Vue 3 in Vite.
+# E-Commerce Store
 
-## Recommended IDE Setup
+A frontend e-commerce application built using Vue.js 3 and Vite.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Overview
 
-## Customize configuration
+This project demonstrates an e-commerce frontend with reusable Vue components and a structured application layout.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Tech Stack
 
-## Project Setup
+- Vue.js 3
+- JavaScript
+- Vite
+- CSS
 
-```sh
+## Features
+
+- E-commerce user interface
+- Reusable Vue components
+- Responsive layouts
+- Product browsing (if implemented)
+- API integration (if implemented)
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Danishhafeez1992/Commerce-Store-API.git
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Start development server:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Build for production:
 
-```sh
+```bash
 npm run build
 ```
+
+## Live Demo
+
+https://commerce-gules-pi.vercel.app/
+
+## Developer
+
+Danish Hafeez
+Frontend Developer
